@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+zelco_db/
+.venv/
+*.egg-info/
